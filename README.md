@@ -26,12 +26,10 @@ El archivo original no se modifica. El servicio trabaja sobre una copia temporal
 ### Instalacion Rapida
 
 ```bash
-git clone https://github.com/USUARIO/lilypond-musicxml-finder-service.git
+git clone https://github.com/emilcar74/lilypond-musicxml-finder-service.git
 cd lilypond-musicxml-finder-service
 ./install.sh
 ```
-
-Sustituye `USUARIO` por el usuario de GitHub donde publiques el repositorio.
 
 Requisitos:
 
